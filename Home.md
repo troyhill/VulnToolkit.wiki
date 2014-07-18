@@ -6,6 +6,7 @@
  * [Water level data from the National Oceanographic and Atmospheric Agency](https://github.com/troyhill/VulnToolkit/wiki/Getting-data-from-NOAA/ "Tools for scraping NOAA data")
  * [Sea level data from the Permanent Service for Mean Sea Level](https://github.com/troyhill/VulnToolkit/wiki/Getting-data-from-the-Permanent-Service-for-Mean-Sea-Level "Tools for scraping PSMSL data")
 
+
 * Analyze hydrologic data
- * Hydroperiod calculations
- * Parsing high and low tides from water level datasets
+ * Characterize flooding regimes
+ * Parse high and low tides from water level datasets
