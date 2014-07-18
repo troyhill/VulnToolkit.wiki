@@ -1,4 +1,4 @@
-Two functions in VulnToolkit interface with [PSMSL](www.psmsl.org) and bring their data into R.
+Two functions in VulnToolkit interface with [PSMSL](http://www.psmsl.org "PSMSL main page") and bring their data into R.
 
 ### List available stations
 `psmsl.stations()`
@@ -6,5 +6,4 @@ Two functions in VulnToolkit interface with [PSMSL](www.psmsl.org) and bring the
 
 ### Access PSMSL data
 `psmsl()`
-
 
