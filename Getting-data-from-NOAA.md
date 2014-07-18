@@ -1,14 +1,14 @@
-# Bringing NOAA data into R
+VulnToolkit has several functions that bring data from the NOAA CO-OPS website into R.
 
-## Find active stations
+### Find active stations
     noaa.stations()
 
 
-## Get tide data
+### Get tide data
     noaa()
 
 
-## Examine harmonic constituents
+### Examine harmonic constituents
     harcon()
 
     form.no()
