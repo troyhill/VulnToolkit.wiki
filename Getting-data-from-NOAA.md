@@ -9,10 +9,13 @@ VulnToolkit has several functions that bring data from the [NOAA CO-OPS website]
 `noaa()`
 
 
-### Examine harmonic constituents
+### Get harmonic constituents
 `harcon()`
 
 `form.no()`
 
+
+### Get tidal datums
+`noaa.datums()`
 
 
