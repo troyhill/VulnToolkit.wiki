@@ -77,3 +77,4 @@ library(ggplot2)
 ggplot(data = data.alt, aes(x = year, y = msl_mm, colour = site)) +
   geom_line() + theme_bw() + scale_y_continuous("MSL (mm)")
 ```
+![plot?](https://github.com/troyhill/images/psmsl_example_plot.png "ggplot example")
