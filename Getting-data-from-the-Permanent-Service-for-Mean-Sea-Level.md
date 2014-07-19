@@ -36,7 +36,13 @@ See below for more usage.
 
 
 **Output**
-The output is a 5-column dataframe. Columns report (1) the year, (2) mean sea level in mm, (3) an indicator of whether days are missing (or the number of days per month, if data is in monthly intervals), (4) a quality flag (if it’s a 1, you should check the documentation for the site), and (5) the site name. 
+
+The output is a 5-column dataframe. Columns report 
+  1. the year 
+  2. mean sea level in mm
+  3. an indicator of whether days are missing (or the number of days per month, if data is in monthly intervals)
+  4. a quality flag (if it’s a 1, you should check the documentation for the site)
+  5. the site name. 
 
 If multiple stations are called at the same time, data is assembled in long form. 
 
