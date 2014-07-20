@@ -22,7 +22,10 @@ d <- noaa.stations(state = c("OR", "RI", "MA", "Germany", "Pluto"))
 ```
 
 ### Get tide data
-`noaa(begindate = "begindate", enddate = "enddate", station = "8467150", units = "meters", datum = "MHW", interval = "HL", time = "GMT", continuous = "FALSE")`
+``` R
+noaa(begindate = "begindate", enddate = "enddate", station = "8467150", 
+units = "meters", datum = "MHW", interval = "HL", time = "GMT", continuous = "FALSE")
+```
 
 **Arguments**
 
