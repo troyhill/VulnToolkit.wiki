@@ -18,7 +18,7 @@ valid states, with invalid locations noted.
 a <- noaa.stations() # all active stations
 b <- noaa.stations(state = "MA") # just MA
 c <- noaa.stations(state = c("RI", "CT")) # multiple states
-d <- noaa.stations(state = c("OR", "RI", "MA", "Germany", "Pluto")) # two erroneous entries 
+d <- noaa.stations(state = c("OR", "RI", "MA", "Germany", "Pluto")) 
 ```
 
 ### Get tide data
@@ -36,7 +36,7 @@ d <- noaa.stations(state = c("OR", "RI", "MA", "Germany", "Pluto")) # two errone
 
 * `datum` sets the vertical reference datum, which defaults to 'MHW'. Alternative datums are 'station', 'NAVD', 'MLLW', 'MLW', 'MSL', 'MTL', 'MHW', 'MHHW', or 'IGLD' (some datums are not available at some sites).
 
-* `interval` sets the measurement interval. This can be 'HL' (default), '6 minute', or 'hourly'. For data on monthly and annual time scales, see [psmsl()](link)
+* `interval` sets the measurement interval. This can be 'HL' (default), '6 minute', or 'hourly'. For data on monthly and annual time scales, see [psmsl()](https://github.com/troyhill/VulnToolkit/wiki/Getting-data-from-the-Permanent-Service-for-Mean-Sea-Level)
 
 * `time` can be 'LST', 'GMT', or 'LST/LDT'. Not all time zones are available for all data. GMT appears to have wider availability than LST, so that's the default.
 
@@ -45,8 +45,11 @@ d <- noaa.stations(state = c("OR", "RI", "MA", "Germany", "Pluto")) # two errone
 
 **Examples**
 ``` R 
+# generate a list of relevant stations
 d <- noaa.stations(state = c("OR", "RI", "MA")) 
-highlow <- noaa(station = d[1,1], begindate = 20130101) # download data using noaa.stations() result 
+
+# download data using noaa.stations() result
+highlow <- noaa(station = d[1,1], begindate = 20130101)  
 ```
 
 ### Get harmonic constituents
