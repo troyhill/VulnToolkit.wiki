@@ -23,12 +23,12 @@ All of the arguments have defaults, so you could get a very long list of station
 psmsl.stations()
 ```
 See below for more usage.
- 
-
-
-
-
   
+  
+  
+  
+  
+   
  
 ### Access PSMSL data
 `psmsl(station = 12, type = "RLR", interval = "annual")`
