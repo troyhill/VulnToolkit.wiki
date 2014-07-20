@@ -1,7 +1,9 @@
 VulnToolkit has several functions that bring data from the [NOAA CO-OPS website](http://co-ops.nos.noaa.gov/stations.html?type=Water+Levels "NOAA CO-OPS main page") into R.
 
 ### Find active stations
-`noaa.stations(state = "all")`
+``` R
+noaa.stations(state = "all")
+```
 
 **Arguments**
 
@@ -56,12 +58,46 @@ highlow <- noaa(station = d[1,1], begindate = 20130101)
 ```
 
 ### Get harmonic constituents
-`harcon()`
+`harcon(station)` scrapes all harmonic constituent data for a given station. 
 
-`form.no()`
+`form.no(station)` uses harmonic constituent data from the NOAA CO-OPS website to calculate tidal form numbers as the ratio of the sum of K1 and O1 diurnal harmonic constituent amplitudes to the sum of the M2 and S2 semidiurnal amplitudes.
 
+**Arguments**
+
+* `station` is a station ID number or a vector of ID numbers (station names can't be used here yet)
+
+**Output**
+
+* `harcon()` returns a dataframe of harmonic constituents and their associated phases, amplitudes, and speeds.
+* `form.no()` returns a dataframe of station number(s) and the corresponding tidal form number(s). This quantifies how strongly semi-diurnal a site's tides are.
+
+**Examples**
+
+``` R
+# retrieve harmonic constituents
+bport.cons <- harcon(8467150) # Bridgeport, CT
+bport.cons
+
+# calculate form number 
+a <- form.no() # Brideport, CT is the default station
+stn.list <- c("8467150", "8461490", "9454240")
+b <- form.no(stn.list)
+b
+```
 
 ### Get tidal datums
-`noaa.datums()`
+`noaa.datums(station = 8467150)` scrapes elevation datums from NOAA CO-OPS website
 
 
+**Arguments**
+
+* `station` is a station ID number
+
+**Output**
+
+`noaa.datums()` returns a dataframe of vertical datum names elevations in meters relative to the station datum for the 1983-2001 epoch. The output also contains a column of times associated with relevant datums (record maximum and minimums, lowest and highest astronomical tides).
+
+
+**Examples**
+bport.datums <- noaa.datums() # Bridgeport, CT
+battery.datums <- noaa.datums(station = 8518750) # Battery, NYC
