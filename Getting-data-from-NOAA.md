@@ -10,6 +10,7 @@ noaa.stations(state = "all")
 * `state` offers an easy way of internally subsetting the data frame to the state(s) of interest. Default is to show 'all' stations.
 
 **Output**
+
 A dataframe with station names, states/territories, and station numbers. If a
 vector of states is provided, some of which are invalid, a dataframe will be produced for the
 valid states, with invalid locations noted.
@@ -49,6 +50,7 @@ units = "meters", datum = "MHW", interval = "HL", time = "GMT", continuous = "FA
 
 
 **Examples**
+
 ``` R 
 # generate a list of relevant stations
 d <- noaa.stations(state = c("OR", "RI", "MA")) 
@@ -71,7 +73,9 @@ highlow <- noaa(station = d[1,1], begindate = 20130101)
 * `harcon()` returns a dataframe of harmonic constituents and their associated phases, amplitudes, and speeds.
 * `form.no()` returns a dataframe of station number(s) and the corresponding tidal form number(s). This quantifies how strongly semi-diurnal a site's tides are.
 
+
 **Examples**
+
 
 ``` R
 # retrieve harmonic constituents
@@ -93,11 +97,14 @@ b
 
 * `station` is a station ID number
 
+
 **Output**
+
 
 `noaa.datums()` returns a dataframe of vertical datum names elevations in meters relative to the station datum for the 1983-2001 epoch. The output also contains a column of times associated with relevant datums (record maximum and minimums, lowest and highest astronomical tides).
 
 
 **Examples**
+
 bport.datums <- noaa.datums() # Bridgeport, CT
 battery.datums <- noaa.datums(station = 8518750) # Battery, NYC
