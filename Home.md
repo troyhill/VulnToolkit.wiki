@@ -10,6 +10,6 @@
 
 
 * Analyze hydrologic data
- * Characterize flooding regimes
  * Parse high and low tides from water level datasets
+ * Characterize flooding regimes
  * Diagnostic tools
