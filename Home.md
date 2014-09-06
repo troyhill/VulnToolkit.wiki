@@ -10,6 +10,6 @@
 
 
 * Analyze hydrologic data
- * Parse high and low tides from water level datasets
+ * [Parse high and low tides from water level datasets](https://github.com/troyhill/VulnToolkit/wiki/Extract-high-and-low-tides-from-water-level-data "HL()")
  * Characterize flooding regimes
  * Diagnostic tools
