@@ -27,7 +27,8 @@ d <- noaa.stations(state = c("OR", "RI", "MA", "Germany", "Pluto"))
 ### Get tide data
 ``` R
 noaa(begindate = "begindate", enddate = "enddate", station = "8467150", 
-units = "meters", datum = "MHW", interval = "HL", time = "GMT", continuous = "FALSE")
+  units = "meters", datum = "MHW", interval = "HL", time = "GMT", 
+  continuous = "TRUE")
 ```
 
 **Arguments**
@@ -46,7 +47,7 @@ units = "meters", datum = "MHW", interval = "HL", time = "GMT", continuous = "FA
 
 * `time` can be 'LST', 'GMT', or 'LST/LDT'. Not all time zones are available for all data. GMT appears to have wider availability than LST, so that's the default.
 
-* `continuous` determines whether a continuous time series is produced, with lengthy gaps (not included in NOAA's data) are filled in with NAs. **By default, this is FALSE.** This option only applies to data at evenly spaced intervals (i.e., it applies to 6 minute or hourly data, but not to high/low data).
+* `continuous` determines whether a continuous time series is produced, with lengthy gaps (not included in NOAA's data) are filled in with NAs. **By default, this is TRUE.** This option only applies to data at evenly spaced intervals (i.e., it applies to 6 minute or hourly data, but not to high/low data).
 
 
 **Examples**
