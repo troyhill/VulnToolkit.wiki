@@ -1,7 +1,9 @@
 Two functions in VulnToolkit interface with [PSMSL](http://www.psmsl.org "PSMSL main page") and bring their data into R.
 
 ### List available stations
-`psmsl.stations(type = "RLR", country = "all", sort.by = "country")`
+``` R
+psmsl.stations(type = "RLR", country = "all", sort.by = "country")
+```
 
 **Arguments**
 * `type` refers to whether data is datum-controlled ("RLR"; the default) or not ("metric"). Metric data are reported exactly as received from the organization gathering the data and don't necessarily use the same datum between years. Revised local reference (“RLR”) data have undergone a quality control step that ensures they are all relative to a common datum, making them superior for analytical purposes. 
@@ -31,7 +33,9 @@ See below for more usage.
    
  
 ### Access PSMSL data
-`psmsl(station = 12, type = "RLR", interval = "annual")`
+``` R
+psmsl(station = 12, type = "RLR", interval = "annual")
+```
 
 **Arguments**
 * `station` sets the station(s) that you want data for; the default station is the Battery in NYC (station ID is 12). The `station` argument accepts station IDs (different from station numbers!) or station names, and a vector of multiple stations can mix the two classes. The main thing to be careful of is that station names need to be identical matches. 
