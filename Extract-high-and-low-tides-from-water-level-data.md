@@ -60,6 +60,11 @@ head(batt.H)
 #6  0.125 2015-01-04 00:06:00    H
 ```
 
+
+
+
+
+
 ###Plot high and low tides
 ``` R
 HL.plot(level, time, period = 13, phantom = TRUE, tides = "all")
