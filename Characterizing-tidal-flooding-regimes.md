@@ -20,7 +20,23 @@ batt.HL <- HL(level = data[, 2], time = data[, 1])
 
 # find MHW for the period of interest
 MHW <- mean(batt.HL$level[batt.HL$tide == "H"])
+
+
+
+
+# show how flooding frequency changes with elevation
+elevs     <- data.frame(elev = seq(from = 0, to = 1.5, by = 0.005))
+elevs$frq <- fld.frq(z = elevs$elev, 
+                     ht = batt.HL[batt.HL$tide == "H", "level"])
+
+elevs$wave.dur  <- fld.frq(data[, 2], elevs$elevs)
+plot(elevs, pch = 19, cex = 0.6, las = 1,
+     ylab = "flooding frequency (% of tides)",
+     xlab = "elevation")
+
 ```
+![alt text][fld.frq]
+
 
 ___
 
@@ -33,7 +49,7 @@ fld.dur(z, level)
 
 ___
 
-###Calculate duration of individual flooding events
+###Duration of individual flooding events
 
 ``` R
 dur.events(level, elevation, percentile = 0.5, 
@@ -42,7 +58,7 @@ dur.events(level, elevation, percentile = 0.5,
 
 ___
 
-###Calculate flooding depths
+###Flooding depths
 
 ``` R
 fld.depth(level, elevation, percentile = 0.5)
@@ -50,7 +66,7 @@ fld.depth(level, elevation, percentile = 0.5)
 
 ___
 
-###Estimate exposure to low-level waves
+###Exposure to low-level waves
 
 ``` R
 wave.dur(level, elevation, buffer = 0.050)
@@ -63,12 +79,13 @@ wave.dur(level, elevation, buffer = 0.050)
 ``` R
 wave.dur(data[, 2], MHW) # data and MHW are defined above
 
-# function accepts and returns vectors
+# show changes with elevation
 elevs           <- data.frame(elevs = c(-1000:1500) / 10^3)
 elevs$wave.dur  <- wave.dur(data[, 2], elevs$elevs)
 plot(elevs)
 ```
 ![alt text][wave.dur]
 
+[fld.frq]: https://raw.githubusercontent.com/troyhill/images/master/NYC_fldfrq_2015.png "fld.frq() results"
 [wave.dur]: https://raw.githubusercontent.com/troyhill/images/master/NYC_waveDur_2015.png "wave.dur() results"
 
