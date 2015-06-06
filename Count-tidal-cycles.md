@@ -8,7 +8,7 @@ number.tides(data, datetime, hl)
 **Arguments**
 * `data` is the dataframe to modify (containing water levels, time stamps)
 
-* `datetime` is the date/time column from the full dataset (used as 'time' argument in call to HL())
+* `datetime` is the date/time column from the full dataset (used as `time` argument in call to `HL()`)
 
 * `hl` is the output from a call to `HL(..., tides = "all")`
 
@@ -57,5 +57,5 @@ tail(battData2)
 #36230     292       0    292     NA
 ```
 
-The column counting flood tides, `fld.no`, is NA during ebb tides; the ebb tide counter (`ebb.no`) behaves similarly. From here you can do lots of other cool analysis, particularly if you have ancillary data (e.g., water quality, velocity/channel cross-sectional areas, meteorology).
+The column counting flood tides, `fld.no`, is `NA` during ebb tides; the ebb tide counter (`ebb.no`) behaves similarly. From here you can do lots of other cool analysis, particularly if you have ancillary data (e.g., water quality, velocity/channel cross-sectional areas, meteorology).
 
