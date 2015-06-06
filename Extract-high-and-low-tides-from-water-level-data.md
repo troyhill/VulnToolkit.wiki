@@ -22,11 +22,12 @@ The `HL()` function takes a dataset of water levels and extracts just the high a
 A dataframe of tide levels, associated time stamps, and tide type (`H` or `L`).
 
 
-**Examples**
+**Example**
 
 ``` R 
 # download some high-frequency tide data
-data <- noaa(station = "The Battery", begindate = 20150101, enddate = 20150531, 
+data <- noaa(station = "The Battery", 
+             begindate = 20150101, enddate = 20150531, 
              interval = "6 minute", datum = "NAVD")
 
 # extract high and low tides
@@ -64,17 +65,17 @@ head(batt.H)
 HL.plot(level, time, period = 13, phantom = TRUE, tides = "all")
 ```
 
-***Arguments***
+**Arguments**
 
 These are identical to `HL()`, described above
 
 
-***Output***
+**Output**
 
 A plot of water levels, with red and blue dots superimposed on high and low tides.
 
 
-***Example***
+**Example**
 
 ``` R
 HL.plot(level = data[, 2], time = data[, 1])
