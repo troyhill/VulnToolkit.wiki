@@ -86,11 +86,12 @@ dur.bias(data = batt.sub, station = "Battery",
 ![alt text][dur.bias.graphic1]
 Figure 1. Water levels at the Battery, NYC, during all of 2013 (panel A), February 2013 (panel B; area outlined in panel A), and the flooding duration curves for both time periods (panel C). Panels A and B were produced using VulnToolkit::HL.plot. For emphasis, high tides are indicated with red dots and low tides with blue dots.
 
+
 ![alt text][dur.bias.graphic2]
 Figure 2. Comparison of flooding durations in February 2013 (“estimated values”) with the year as a whole (“reference values”) is shown in left panel – this is the same data as in Fig. 2C. Right panel shows the bias associated with estimated flooding durations. This figure is the graphical output from dur.bias.
 
 [dur.bias.graphic1]: https://raw.githubusercontent.com/troyhill/images/master/NY_HLplot_2013.png "Figure 1"
 
-[dur.bias.graphic1]: https://raw.githubusercontent.com/troyhill/images/master/NYC_dur_bias_output.png "Figure 2"
+[dur.bias.graphic2]: https://raw.githubusercontent.com/troyhill/images/master/NYC_dur_bias_output.png "Figure 2"
 
 
