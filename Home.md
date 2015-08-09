@@ -3,10 +3,10 @@
 
 
 ### What can I  do with VulnToolkit? 
-* Access water level and tide data
+* Access publicly available water level, tide, and meteorological data
 
- * [Water level data from the National Oceanic and Atmospheric Administration](https://github.com/troyhill/VulnToolkit/wiki/Getting-data-from-NOAA/ "Tools for scraping NOAA data")
- * [Sea level data from the Permanent Service for Mean Sea Level](https://github.com/troyhill/VulnToolkit/wiki/Getting-data-from-the-Permanent-Service-for-Mean-Sea-Level "Tools for scraping PSMSL data")
+ * [Data from the National Oceanic and Atmospheric Administration](https://github.com/troyhill/VulnToolkit/wiki/Getting-data-from-NOAA/ "Tools for scraping NOAA data")
+ * [Data from the Permanent Service for Mean Sea Level](https://github.com/troyhill/VulnToolkit/wiki/Getting-data-from-the-Permanent-Service-for-Mean-Sea-Level "Tools for scraping PSMSL data")
 
 
 * Analyze water level datasets
