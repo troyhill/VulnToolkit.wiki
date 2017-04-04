@@ -67,7 +67,7 @@ head(batt.H)
   
    
  
-###Plot high and low tides
+### Plot high and low tides
 ``` R
 HL.plot(level, time, period = 13, phantom = TRUE, tides = "all")
 ```
