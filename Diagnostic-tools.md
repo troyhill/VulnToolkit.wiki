@@ -1,5 +1,5 @@
 
-###Measure bias in flooding duration estimates
+### Measure bias in flooding duration estimates
 
 ``` R
 dur.bias(data, station = 8518750, 
