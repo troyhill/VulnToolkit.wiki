@@ -2,7 +2,7 @@ Several functions in `Vulntoolkit` describe tidal flooding regimes.
 
 ___
 
-###Flooding frequency
+### Flooding frequency
 
 ``` R
 fld.frq(z, ht,  units = "percent") 
@@ -45,7 +45,7 @@ plot(elevs, pch = 19, cex = 0.6, las = 1,
 
 ___
 
-###Cumulative flooding duration
+### Cumulative flooding duration
 
 ``` R
 fld.dur(z, level) 
@@ -71,7 +71,7 @@ plot(elevs)
 
 ___
 
-###Duration of individual flooding events
+### Duration of individual flooding events
 
 ``` R
 dur.events(level, elevation, percentile = 0.5, 
@@ -126,7 +126,7 @@ elevs$median.depth <- fld.depth(elevation = elevs$elev,
 
 ___
 
-###Exposure to low-level waves
+### Exposure to low-level waves
 
 ``` R
 wave.dur(level, elevation, buffer = 0.050)
